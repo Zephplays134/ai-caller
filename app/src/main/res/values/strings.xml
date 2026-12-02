@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">AI Caller</string>
+    <string name="app_title">AI Caller</string>
+    <string name="app_subtitle">Your pocket line to Fo on wajo.ai</string>
+    <string name="status_no_number">No Fo number saved yet. Tap "Set Fo number" first.</string>
+    <string name="status_number">Fo number saved: %1$s</string>
+    <string name="call_fo">Call Fo</string>
+    <string name="text_fo">Text Fo</string>
+    <string name="message_hint">What should Fo handle?</string>
+    <string name="set_number">Set Fo number</string>
+    <string name="open_wajo">Open wajo.ai</string>
+    <string name="number_dialog_title">Fo number</string>
+    <string name="number_dialog_message">Paste the Fo number from your Wajo profile. Texts from your phone reach Fo only when your number is on your Wajo profile.</string>
+    <string name="number_hint">+1…</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="set_number_first">Save your Fo number first.</string>
+</resources>
